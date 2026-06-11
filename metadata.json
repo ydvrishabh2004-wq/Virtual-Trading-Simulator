@@ -1,0 +1,6 @@
+{
+  "name": "PaperTrade Pro",
+  "description": "An offline-first virtual trading terminal replicating the Indian stock market with live price simulations, portfolio graphs, sorting holdings, and detailed trade histories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
